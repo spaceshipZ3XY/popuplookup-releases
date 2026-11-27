@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>PopupLookup</title>
+    <item>
+      <title>버전 1.0</title>
+      <pubDate>Fri, 27 Nov 2026 09:53:00 +0000</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/spaceshipZ3XY/popuplookup-releases/releases/download/v1.0/PopupLookup-1.0.dmg" sparkle:edSignature="aLDBNZw44NasOWIltRXfNMk290u/sBNTtyKybGGnm/APPfiWhMt7w6bGFnNw98PWwdIjb5fqL8erkPfpOjKPBA==" length="3678549" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
