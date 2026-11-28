@@ -3,6 +3,14 @@
   <channel>
     <title>PopupLookup</title>
     <item>
+      <title>버전 1.2</title>
+      <pubDate>Sat, 28 Nov 2026 07:50:16 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/spaceshipZ3XY/popuplookup-releases/releases/download/v1.2/PopupLookup-1.2.dmg" sparkle:edSignature="x6WpwALovh7T5IbPLHFr34UCvWve07Fsj4fgKksl83fSIFlFAxwFLzGwkNOnzCEU20+Ah/lWiCSFI11+JyweCA==" length="3750666" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>버전 1.1</title>
       <pubDate>Fri, 27 Nov 2026 10:31:44 +0000</pubDate>
       <sparkle:version>2</sparkle:version>
