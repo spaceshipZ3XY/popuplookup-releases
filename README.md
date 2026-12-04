@@ -2,6 +2,10 @@
 
 **Drag over any text on your Mac screen → instantly search, translate, or copy it.**
 
+![PopupLookup demo: drag over text in an image and the Korean translation pops up next to the mouse](assets/demo.gif)
+
+<sub>Translate (⌃⌥⇧D) → drag over the text → translation appears next to your mouse. Demo image: NASA/JPL-Caltech (Voyager 2 infographic).</sub>
+
 PopupLookup is a small menu-bar app for macOS. Press a shortcut, drag over text anywhere on the screen (images, videos, PDFs, apps that don't let you select text), and PopupLookup reads the text with Apple's on-device text recognition and shows Google Search or Google Translate in a popup right next to your mouse.
 
 [**⬇ Download the latest version**](https://github.com/spaceshipZ3XY/popuplookup-releases/releases/latest) · macOS 14 Sonoma or later · Apple silicon & Intel
