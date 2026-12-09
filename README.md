@@ -10,6 +10,8 @@ English · [한국어](#한국어)
 
 ### [⬇ Download PopupLookup (free)](https://github.com/spaceshipZ3XY/popuplookup-releases/releases/latest)
 
+🌐 Website: **[spaceshipz3xy.github.io/popuplookup](https://spaceshipz3xy.github.io/popuplookup/)** · [Privacy policy](https://spaceshipz3xy.github.io/popuplookup/privacy.html)
+
 macOS 14 Sonoma or later · Apple silicon & Intel · Signed and notarized by Apple
 
 ---
@@ -93,6 +95,8 @@ Found a bug or have an idea? [Open an issue](https://github.com/spaceshipZ3XY/po
 **Mac 화면의 글자를 드래그하면 바로 검색·번역·복사.**
 
 ### [⬇ PopupLookup 무료 다운로드](https://github.com/spaceshipZ3XY/popuplookup-releases/releases/latest)
+
+🌐 웹사이트: **[spaceshipz3xy.github.io/popuplookup](https://spaceshipz3xy.github.io/popuplookup/)** · [개인정보 처리방침](https://spaceshipz3xy.github.io/popuplookup/privacy.html)
 
 macOS 14 이상 · Apple 실리콘 & Intel · Apple 공증 완료
 
