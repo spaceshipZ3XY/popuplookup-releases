@@ -4,9 +4,9 @@
 
 English · [한국어](#한국어)
 
-![PopupLookup demo: drag over text in an image and the Korean translation pops up next to the mouse](assets/demo.gif)
+![PopupLookup demo: press Control-Option-D, drag over text in a playing video or a poster image, and Google results pop up next to the cursor](assets/demo-en.gif)
 
-<sub>Translate (⌃⌥⇧D) → drag over the text → translation appears next to your mouse. Demo image: NASA/JPL-Caltech (Voyager 2 infographic).</sub>
+<sub>Search (⌃⌥D) → drag over any text — even in a playing video or an image → Google results pop up next to your cursor. Translate works the same way with ⌃⌥⇧D.</sub>
 
 ### [⬇ Download PopupLookup (free)](https://github.com/spaceshipZ3XY/popuplookup-releases/releases/latest/download/PopupLookup.dmg)
 
@@ -93,6 +93,10 @@ Found a bug or have an idea? [Open an issue](https://github.com/spaceshipZ3XY/po
 ## 한국어
 
 **Mac 화면의 글자를 드래그하면 바로 검색·번역·복사.**
+
+![PopupLookup 데모: 이미지 속 글자를 드래그하면 마우스 옆에 한국어 번역이 뜬다](assets/demo.gif)
+
+<sub>번역(⌃⌥⇧D) → 글자 위로 드래그 → 마우스 옆에 번역. 데모 이미지: NASA/JPL-Caltech (Voyager 2 인포그래픽).</sub>
 
 ### [⬇ PopupLookup 무료 다운로드](https://github.com/spaceshipZ3XY/popuplookup-releases/releases/latest/download/PopupLookup.dmg)
 
