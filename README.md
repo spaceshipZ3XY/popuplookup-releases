@@ -8,7 +8,7 @@ English · [한국어](#한국어)
 
 <sub>Translate (⌃⌥⇧D) → drag over the text → translation appears next to your mouse. Demo image: NASA/JPL-Caltech (Voyager 2 infographic).</sub>
 
-### [⬇ Download PopupLookup (free)](https://github.com/spaceshipZ3XY/popuplookup-releases/releases/latest)
+### [⬇ Download PopupLookup (free)](https://github.com/spaceshipZ3XY/popuplookup-releases/releases/latest/download/PopupLookup.dmg)
 
 🌐 Website: **[spaceshipz3xy.github.io/popuplookup](https://spaceshipz3xy.github.io/popuplookup/)** · [Privacy policy](https://spaceshipz3xy.github.io/popuplookup/privacy.html)
 
@@ -55,7 +55,7 @@ Recognizes English, Korean, Japanese, Chinese, and most European languages, usin
 
 ## Install
 
-1. [Download the `.dmg`](https://github.com/spaceshipZ3XY/popuplookup-releases/releases/latest) and drag PopupLookup to Applications.
+1. [Download the `.dmg`](https://github.com/spaceshipZ3XY/popuplookup-releases/releases/latest/download/PopupLookup.dmg) and drag PopupLookup to Applications.
 2. Open it. Allow **Screen Recording** when macOS asks (System Settings › Privacy & Security › Screen Recording).
 3. Look for the 🔍 icon in the menu bar, then press ⌃⌥D and drag over some text.
 
@@ -94,7 +94,7 @@ Found a bug or have an idea? [Open an issue](https://github.com/spaceshipZ3XY/po
 
 **Mac 화면의 글자를 드래그하면 바로 검색·번역·복사.**
 
-### [⬇ PopupLookup 무료 다운로드](https://github.com/spaceshipZ3XY/popuplookup-releases/releases/latest)
+### [⬇ PopupLookup 무료 다운로드](https://github.com/spaceshipZ3XY/popuplookup-releases/releases/latest/download/PopupLookup.dmg)
 
 🌐 웹사이트: **[spaceshipz3xy.github.io/popuplookup](https://spaceshipz3xy.github.io/popuplookup/)** · [개인정보 처리방침](https://spaceshipz3xy.github.io/popuplookup/privacy.html)
 
@@ -138,7 +138,7 @@ PopupLookup은 macOS 메뉴바 앱입니다. 단축키를 누르고 화면의 �
 
 ### 설치
 
-1. [`.dmg` 다운로드](https://github.com/spaceshipZ3XY/popuplookup-releases/releases/latest) 후 PopupLookup을 응용 프로그램 폴더로 드래그
+1. [`.dmg` 다운로드](https://github.com/spaceshipZ3XY/popuplookup-releases/releases/latest/download/PopupLookup.dmg) 후 PopupLookup을 응용 프로그램 폴더로 드래그
 2. 앱을 열고, macOS가 물으면 **화면 기록**을 허용 (시스템 설정 › 개인정보 보호 및 보안 › 화면 기록)
 3. 메뉴바의 🔍 아이콘을 확인한 뒤 ⌃⌥D를 누르고 글자를 드래그해 보세요.
 
